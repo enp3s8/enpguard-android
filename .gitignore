@@ -1,0 +1,57 @@
+# Gradle / Android build outputs
+.gradle/
+.kotlin/
+build/
+**/build/
+out/
+local.properties
+*.apk
+*.aab
+*.ap_
+*.idsig
+*.dex
+*.class
+*.tar.gz
+
+# Native compiled artifacts & CMake/NDK caches (built via native/build-native.sh)
+**/src/main/jniLibs/**/*.so
+native/hev-build/obj/
+native/hev-build/libs/
+native/hev-socks5-tunnel/third-part/wintun/bin/
+worker-xray/.cxx/
+worker-mihomo/.cxx/
+**/.cxx/
+*.o
+*.a
+*.so
+*.dll
+
+# Signing keys, secrets & local runtime exports
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.key
+*.pem
+keystore.properties
+.env
+.env.*
+!.env.example
+profiles.json
+subscriptions.json
+ip-intel.json
+config.json
+
+# Caches, tool artifacts & OS/IDE junk
+__pycache__/
+*.py[cod]
+node_modules/
+target/
+.idea/
+*.iml
+.vscode/
+.DS_Store
+*.log
+*.tmp
+*~
+*.swp
